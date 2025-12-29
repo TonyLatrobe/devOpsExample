@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "author": "Alice Example",
+    "title": "Welcome to the course blog",
+    "description": "First sample post to verify the list layout.",
+    "imageUrl": "https://placehold.co/600x400",
+    "createdAt": "2025-11-24"
+  },
+  {
+    "id": 2,
+    "author": "Bob Student",
+    "title": "DevOps pipelines 101",
+    "description": "A quick intro post to test navigation to detail pages.",
+    "imageUrl": "https://placehold.co/600x400",
+    "createdAt": "2025-11-25"
+  }
+]
